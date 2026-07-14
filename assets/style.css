@@ -632,3 +632,72 @@ html.js .reveal.in { opacity: 1; transform: none; }
 
   .quote { padding: 38px 26px; }
 }
+
+/* ─── Large / ultrawide screens ───────────────────────────────────────
+   Above 1440px everything keeps growing with the viewport instead of
+   freezing at the desktop caps, so the page doesn't shrink into a small
+   island in the middle of a 4K/5K display. Every value starts at exactly
+   its ≤1440px size (no jump at the breakpoint) and tops out around 2300px. */
+@media (min-width: 1440px) {
+  html { scroll-padding-top: clamp(74px, 5vw, 104px); }
+
+  .nav { padding: clamp(14px, 0.9vw, 22px) clamp(34px, 2.6vw, 72px); }
+  .nav-right { gap: clamp(26px, 1.8vw, 40px); }
+  .nav-link { font-size: clamp(13px, 0.8vw, 17px); }
+  .brand-word { font-size: clamp(15px, 0.95vw, 20px); }
+  #lang-select { font-size: clamp(12px, 0.75vw, 16px); padding: clamp(6px, 0.5vw, 10px) clamp(8px, 0.6vw, 12px); }
+
+  /* Hero — the container, the headline and the artwork grow together, so
+     the wordmark (white-space: nowrap) always fits its grid column. */
+  .hero-inner { max-width: clamp(1120px, 74vw, 1660px); gap: clamp(48px, 3vw, 80px); }
+  .wordmark { font-size: clamp(84px, 5.7vw, 128px); }
+  .labs { font-size: clamp(30px, 2vw, 44px); }
+  .labs-rule { width: clamp(110px, 7vw, 160px); }
+  .tagline { font-size: clamp(16px, 1.05vw, 22px); }
+  .btn { font-size: clamp(13.5px, 0.85vw, 17px); padding: clamp(15px, 1vw, 20px) clamp(32px, 2.2vw, 46px); }
+  .hero-art img { width: clamp(400px, 22vw, 520px); }
+  .scroll-label { font-size: clamp(10.5px, 0.68vw, 14px); }
+
+  /* Sections */
+  .section { padding: clamp(110px, 7vw, 160px) 24px; }
+  .wrap { max-width: clamp(1060px, 70vw, 1560px); }
+  .eyebrow { font-size: clamp(12px, 0.72vw, 16px); }
+  .section h2, .footer h2 { font-size: clamp(44px, 2.9vw, 64px); }
+  .section-intro { font-size: clamp(16.5px, 1.05vw, 21px); max-width: clamp(720px, 45vw, 1000px); }
+
+  /* Cards — pin to 4 columns; auto-fit would open a 5th/6th empty slot
+     in the wider container (there are only 4 regular cards + 1 wide one). */
+  .cards { grid-template-columns: repeat(4, 1fr); gap: clamp(22px, 1.4vw, 32px); }
+  .card { padding: clamp(28px, 1.8vw, 40px) clamp(24px, 1.6vw, 34px); }
+  .card-icon { width: clamp(46px, 2.9vw, 64px); height: clamp(46px, 2.9vw, 64px); }
+  .card-icon svg { width: clamp(24px, 1.5vw, 32px); height: clamp(24px, 1.5vw, 32px); }
+  .card h3 { font-size: clamp(18px, 1.15vw, 24px); }
+  .card-sub { font-size: clamp(11px, 0.68vw, 14px); }
+  .card-desc { font-size: clamp(14px, 0.9vw, 18px); }
+  .card-link { font-size: clamp(12px, 0.75vw, 15px); }
+  .card-link-sm { font-size: clamp(10.5px, 0.66vw, 13.5px); }
+  .card-wide .card-desc { max-width: clamp(680px, 44vw, 980px); }
+
+  /* About + quote */
+  .about-grid { gap: clamp(64px, 4vw, 90px); }
+  .about-text p { font-size: clamp(16.5px, 1.05vw, 21px); }
+  .about-fig img { max-width: clamp(360px, 23vw, 520px); }
+  .about-fig figcaption { font-size: clamp(12.5px, 0.78vw, 16px); }
+  .quote { max-width: clamp(820px, 52vw, 1160px); padding: clamp(44px, 2.8vw, 60px) clamp(48px, 3.2vw, 68px); }
+  .quote-text { font-size: clamp(33px, 2.2vw, 46px); }
+  .quote-src { font-size: clamp(13px, 0.82vw, 17px); }
+  .quote-note { font-size: clamp(12.5px, 0.78vw, 16px); }
+
+  /* AI pillars */
+  .pillars { gap: clamp(22px, 1.4vw, 32px); }
+  .pillar { padding: clamp(30px, 1.9vw, 42px) clamp(26px, 1.7vw, 36px); }
+  .pillar-icon svg { width: clamp(34px, 2.1vw, 46px); height: clamp(34px, 2.1vw, 46px); }
+  .pillar h3 { font-size: clamp(15.5px, 1vw, 20px); }
+  .pillar p { font-size: clamp(14px, 0.9vw, 18px); }
+
+  /* Footer */
+  .footer { padding: clamp(110px, 7vw, 160px) 24px 46px; }
+  .footer-text { font-size: clamp(16px, 1vw, 20px); max-width: clamp(560px, 36vw, 800px); }
+  .footer-mail { font-size: clamp(26px, 1.7vw, 36px); }
+  .copyright { font-size: clamp(12px, 0.75vw, 15px); }
+}
