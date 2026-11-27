@@ -23,6 +23,7 @@
       'proj.sss.desc': 'Piaci mintázatok és szignálok szkennere — hogy a zajból jel legyen, és a döntéseid mögött adat álljon.',
       'proj.mem.sub': 'FINTECH · RADAR',
       'proj.mem.desc': 'A meme-részvények radarja: hype, hangulat és mozgás egy helyen — mielőtt a tömeg odaérne.',
+      'proj.disclaimer': 'Kizárólag tájékoztató jellegű. Nem minősül befektetési tanácsadásnak.',
       'proj.he.sub': 'ADATVIZUALIZÁCIÓ · TÖRTÉNELEM',
       'proj.he.desc': 'Utazás az idő térképén: a Föld történelme interaktívan, rétegről rétegre, korszakról korszakra.',
       'proj.riddloc.sub': 'GPS · KINCSVADÁSZAT',
@@ -46,7 +47,9 @@
       'ai.p3.text': 'Az AI erejét arra fordítjuk, hogy a termékeink okosabbá, hozzáférhetőbbé és hasznosabbá váljanak — mindenkinek.',
       'contact.eyebrow': 'KAPCSOLAT',
       'contact.title': 'Beszélgessünk!',
-      'contact.text': 'Ötleted van? Kérdésed? Vagy csak megsimogatnád Pindiborkát? Írj nekünk bátran.'
+      'contact.text': 'Ötleted van? Kérdésed? Vagy csak megsimogatnád Pindiborkát? Írj nekünk bátran.',
+      'footer.terms': 'Felhasználási feltételek',
+      'footer.privacy': 'Adatvédelmi tájékoztató'
     },
 
     en: {
@@ -69,6 +72,7 @@
       'proj.sss.desc': "A scanner for market patterns and signals — turning noise into signal, so there's data behind your decisions.",
       'proj.mem.sub': 'FINTECH · RADAR',
       'proj.mem.desc': 'A radar for meme stocks: hype, sentiment and movement in one place — before the crowd gets there.',
+      'proj.disclaimer': 'For informational purposes only. Not investment advice.',
       'proj.he.sub': 'DATA VISUALIZATION · HISTORY',
       'proj.he.desc': "A journey across the map of time: Earth's history, interactive, layer by layer, era by era.",
       'proj.riddloc.sub': 'GPS · TREASURE HUNT',
@@ -92,7 +96,9 @@
       'ai.p3.text': 'We use the power of AI to make our products smarter, more accessible and more useful — for everyone.',
       'contact.eyebrow': 'CONTACT',
       'contact.title': "Let's talk!",
-      'contact.text': 'Got an idea? A question? Or would you just like to pet Pindiborka? Drop us a line.'
+      'contact.text': 'Got an idea? A question? Or would you just like to pet Pindiborka? Drop us a line.',
+      'footer.terms': 'Terms of Service',
+      'footer.privacy': 'Privacy Policy'
     },
 
     es: {
@@ -115,6 +121,7 @@
       'proj.sss.desc': 'Un escáner de patrones y señales de mercado — para convertir el ruido en señal y que haya datos detrás de tus decisiones.',
       'proj.mem.sub': 'FINTECH · RADAR',
       'proj.mem.desc': 'El radar de las acciones meme: hype, sentimiento y movimiento en un solo lugar — antes de que llegue la multitud.',
+      'proj.disclaimer': 'Solo con fines informativos. No constituye asesoramiento de inversión.',
       'proj.he.sub': 'VISUALIZACIÓN DE DATOS · HISTORIA',
       'proj.he.desc': 'Un viaje por el mapa del tiempo: la historia de la Tierra, interactiva, capa a capa, época a época.',
       'proj.riddloc.sub': 'GPS · BÚSQUEDA DEL TESORO',
@@ -138,7 +145,9 @@
       'ai.p3.text': 'Usamos el poder de la IA para que nuestros productos sean más inteligentes, más accesibles y más útiles — para todos.',
       'contact.eyebrow': 'CONTACTO',
       'contact.title': '¡Hablemos!',
-      'contact.text': '¿Tienes una idea? ¿Una pregunta? ¿O solo quieres acariciar a Pindiborka? Escríbenos sin miedo.'
+      'contact.text': '¿Tienes una idea? ¿Una pregunta? ¿O solo quieres acariciar a Pindiborka? Escríbenos sin miedo.',
+      'footer.terms': 'Términos del servicio',
+      'footer.privacy': 'Política de privacidad'
     },
 
     fr: {
@@ -161,6 +170,7 @@
       'proj.sss.desc': 'Un scanner de motifs et de signaux de marché — pour transformer le bruit en signal et appuyer vos décisions sur des données.',
       'proj.mem.sub': 'FINTECH · RADAR',
       'proj.mem.desc': "Le radar des actions mèmes : hype, sentiment et mouvement au même endroit — avant que la foule n'arrive.",
+      'proj.disclaimer': 'À titre informatif uniquement. Ne constitue pas un conseil en investissement.',
       'proj.he.sub': 'DATAVISUALISATION · HISTOIRE',
       'proj.he.desc': "Un voyage sur la carte du temps : l'histoire de la Terre, interactive, couche par couche, époque par époque.",
       'proj.riddloc.sub': 'GPS · CHASSE AU TRÉSOR',
@@ -184,7 +194,9 @@
       'ai.p3.text': "Nous mettons la puissance de l'IA au service de produits plus intelligents, plus accessibles et plus utiles — pour tout le monde.",
       'contact.eyebrow': 'CONTACT',
       'contact.title': 'Discutons !',
-      'contact.text': "Une idée ? Une question ? Ou simplement envie de caresser Pindiborka ? Écrivez-nous."
+      'contact.text': "Une idée ? Une question ? Ou simplement envie de caresser Pindiborka ? Écrivez-nous.",
+      'footer.terms': 'Conditions d’utilisation',
+      'footer.privacy': 'Politique de confidentialité'
     },
 
     it: {
@@ -207,6 +219,7 @@
       'proj.sss.desc': 'Uno scanner di pattern e segnali di mercato — per trasformare il rumore in segnale e mettere i dati dietro le tue decisioni.',
       'proj.mem.sub': 'FINTECH · RADAR',
       'proj.mem.desc': 'Il radar delle meme stock: hype, sentiment e movimento in un unico posto — prima che arrivi la folla.',
+      'proj.disclaimer': 'Solo a scopo informativo. Non costituisce consulenza in materia di investimenti.',
       'proj.he.sub': 'VISUALIZZAZIONE DATI · STORIA',
       'proj.he.desc': 'Un viaggio sulla mappa del tempo: la storia della Terra, interattiva, strato dopo strato, epoca dopo epoca.',
       'proj.riddloc.sub': 'GPS · CACCIA AL TESORO',
@@ -230,7 +243,9 @@
       'ai.p3.text': "Usiamo la forza dell'IA per rendere i nostri prodotti più intelligenti, più accessibili e più utili — per tutti.",
       'contact.eyebrow': 'CONTATTI',
       'contact.title': 'Parliamone!',
-      'contact.text': "Hai un'idea? Una domanda? O vuoi solo accarezzare Pindiborka? Scrivici senza esitare."
+      'contact.text': "Hai un'idea? Una domanda? O vuoi solo accarezzare Pindiborka? Scrivici senza esitare.",
+      'footer.terms': 'Termini di servizio',
+      'footer.privacy': 'Informativa sulla privacy'
     },
 
     de: {
@@ -253,6 +268,7 @@
       'proj.sss.desc': 'Ein Scanner für Marktmuster und Signale — damit aus Rauschen ein Signal wird und hinter deinen Entscheidungen Daten stehen.',
       'proj.mem.sub': 'FINTECH · RADAR',
       'proj.mem.desc': 'Das Radar für Meme-Aktien: Hype, Stimmung und Bewegung an einem Ort — bevor die Masse dort ankommt.',
+      'proj.disclaimer': 'Nur zu Informationszwecken. Keine Anlageberatung.',
       'proj.he.sub': 'DATENVISUALISIERUNG · GESCHICHTE',
       'proj.he.desc': 'Eine Reise über die Landkarte der Zeit: die Geschichte der Erde, interaktiv, Schicht für Schicht, Epoche für Epoche.',
       'proj.riddloc.sub': 'GPS · SCHATZSUCHE',
@@ -276,7 +292,9 @@
       'ai.p3.text': 'Wir nutzen die Kraft der KI, um unsere Produkte klüger, zugänglicher und nützlicher zu machen — für alle.',
       'contact.eyebrow': 'KONTAKT',
       'contact.title': 'Reden wir!',
-      'contact.text': 'Du hast eine Idee? Eine Frage? Oder möchtest du Pindiborka einfach nur streicheln? Schreib uns einfach.'
+      'contact.text': 'Du hast eine Idee? Eine Frage? Oder möchtest du Pindiborka einfach nur streicheln? Schreib uns einfach.',
+      'footer.terms': 'Nutzungsbedingungen',
+      'footer.privacy': 'Datenschutzerklärung'
     },
 
     ko: {
@@ -299,6 +317,7 @@
       'proj.sss.desc': '시장의 패턴과 신호를 읽는 스캐너 — 소음을 신호로 바꾸어, 당신의 결정 뒤에 데이터가 서 있도록.',
       'proj.mem.sub': '핀테크 · 레이더',
       'proj.mem.desc': '밈 주식 레이더: 하이프, 심리, 움직임을 한곳에서 — 군중이 도착하기 전에.',
+      'proj.disclaimer': '정보 제공 목적으로만 제공됩니다. 투자 조언이 아닙니다.',
       'proj.he.sub': '데이터 시각화 · 역사',
       'proj.he.desc': '시간의 지도를 여행하다: 지구의 역사를 층층이, 시대별로, 인터랙티브하게.',
       'proj.riddloc.sub': 'GPS · 보물찾기',
@@ -322,7 +341,9 @@
       'ai.p3.text': 'AI의 힘을 제품을 더 똑똑하고, 더 접근하기 쉽고, 더 유용하게 만드는 데 씁니다 — 모두를 위해.',
       'contact.eyebrow': '연락처',
       'contact.title': '이야기해요!',
-      'contact.text': '아이디어가 있나요? 궁금한 점이 있나요? 아니면 그저 Pindiborka를 쓰다듬고 싶나요? 편하게 연락 주세요.'
+      'contact.text': '아이디어가 있나요? 궁금한 점이 있나요? 아니면 그저 Pindiborka를 쓰다듬고 싶나요? 편하게 연락 주세요.',
+      'footer.terms': '이용약관',
+      'footer.privacy': '개인정보 처리방침'
     },
 
     ja: {
@@ -345,6 +366,7 @@
       'proj.sss.desc': '市場のパターンとシグナルを読み取るスキャナー — ノイズをシグナルに変え、あなたの判断の裏にデータを。',
       'proj.mem.sub': 'フィンテック · レーダー',
       'proj.mem.desc': 'ミーム株のレーダー：ハイプ、センチメント、値動きをひとつの場所で — 群衆が押し寄せる前に。',
+      'proj.disclaimer': '情報提供のみを目的としています。投資助言ではありません。',
       'proj.he.sub': 'データビジュアライゼーション · 歴史',
       'proj.he.desc': '時間の地図をめぐる旅：地球の歴史を、層ごとに、時代ごとに、インタラクティブに。',
       'proj.riddloc.sub': 'GPS · 宝探し',
@@ -368,7 +390,9 @@
       'ai.p3.text': 'AIの力を、プロダクトをより賢く、より使いやすく、より役立つものにするために使います — すべての人のために。',
       'contact.eyebrow': 'お問い合わせ',
       'contact.title': '話しましょう！',
-      'contact.text': 'アイデアがありますか？質問が？それとも Pindiborka を撫でてみたいだけ？気軽にご連絡ください。'
+      'contact.text': 'アイデアがありますか？質問が？それとも Pindiborka を撫でてみたいだけ？気軽にご連絡ください。',
+      'footer.terms': '利用規約',
+      'footer.privacy': 'プライバシーポリシー'
     }
   };
 
